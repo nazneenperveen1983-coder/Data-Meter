@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Data Meter",
+  "description": "Advanced Dual-SIM and Wi-Fi data usage monitoring application with network analytics, forecasting, 90-day retention, and Bengali/English localization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

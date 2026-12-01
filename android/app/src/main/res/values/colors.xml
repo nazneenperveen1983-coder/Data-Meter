@@ -1,0 +1,9 @@
+<resources>
+    <color name="sim1_blue">#3B82F6</color>
+    <color name="sim2_orange">#F97316</color>
+    <color name="wifi_green">#10B981</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="alert_red">#EF4444</color>
+    <color name="background_light">#F8FAFC</color>
+    <color name="background_dark">#0F172A</color>
+</resources>

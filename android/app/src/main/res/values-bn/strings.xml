@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">এআই স্মার্ট ডেটা মিটার</string>
+    <string name="tab_dashboard">ড্যাশবোর্ড</string>
+    <string name="tab_history">ইতিহাস</string>
+    <string name="tab_analytics">বিশ্লেষণ</string>
+    <string name="tab_settings">সেটিংস</string>
+    <string name="sim_1">সিম ১</string>
+    <string name="sim_2">সিম ২</string>
+    <string name="wifi">ওয়াই-ফাই</string>
+    <string name="usage_today">আজকের খরচ</string>
+    <string name="monthly_total">মাসিক মোট</string>
+    <string name="daily_budget">দৈনিক বাজেট</string>
+    <string name="remaining_data">অবশিষ্ট ডেটা</string>
+    <string name="daily_limit_guard">দৈনিক ডেটা লিমিট গার্ড</string>
+    <string name="daily_limit_reached">দৈনিক সীমা পূর্ণ</string>
+    <string name="usage_access_required">নেটওয়ার্ক ব্যবহারের সঠিক পরিসংখ্যান পেতে ইউজ এক্সেস অনুমতি প্রয়োজন।</string>
+</resources>
